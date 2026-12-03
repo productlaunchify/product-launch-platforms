@@ -40,6 +40,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Startup Buffer](https://startupbuffer.com/site/submit) - Startup directory with 33,000+ listings where founders submit new products for discovery; paid homepage features put a product in front of people browsing new startups.
 - [Push my project](https://pushmyproject.com) - Free directory for SaaS, apps and side projects; every listing gets its own product page in English and German and a dofollow backlink.
 - [NewLaunch](https://newlaunch.app/) - Free daily launch platform for makers; a new board starts every day at midnight UTC and the community upvotes launches. Every launch is admin-reviewed, product links are nofollow and no badge is required.
+- [wentlive.today](https://wentlive.today/submit) - Launch platform with Monday, Wednesday and Friday UTC launch cohorts; every submission gets an AI and administrator review and a permanent product page, and the free listing requires a visible badge.
 
 ## AI & Tool-Focused Launch Directories
 
