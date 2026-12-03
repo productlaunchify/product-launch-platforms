@@ -41,6 +41,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Push my project](https://pushmyproject.com) - Free directory for SaaS, apps and side projects; every listing gets its own product page in English and German and a dofollow backlink.
 - [NewLaunch](https://newlaunch.app/) - Free daily launch platform for makers; a new board starts every day at midnight UTC and the community upvotes launches. Every launch is admin-reviewed, product links are nofollow and no badge is required.
 - [wentlive.today](https://wentlive.today/submit) - Launch platform with Monday, Wednesday and Friday UTC launch cohorts; every submission gets an AI and administrator review and a permanent product page, and the free listing requires a visible badge.
+- [Findstack](https://www.findstack.com/products/add/new) - Software directory where B2B buyers compare SaaS and AI tools by reviews, pricing and features; makers can submit a product for free.
 
 ## AI & Tool-Focused Launch Directories
 
