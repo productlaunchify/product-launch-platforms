@@ -23,6 +23,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [SideHunt](https://sidehunt.io) – A discovery platform for side projects and indie hacker creations.
 - [Nick Launches](https://nicklaunches.com/) - Launch platform for builders, AI startups, and SaaS founders to get discovered and earn a permanent dofollow backlink.
 - [LaunchOn.it](https://launchon.it) - Weekly product leaderboard and launch platform designed to give SaaS products real community exposure and lasting backlinks.
+- [Daily Shipped](https://dailyshipped.com) – A free daily paper of brand-new apps: no paid queue, makers claim their page, readers vote, and the week's launches go out by email every Friday.
 - [Revmanic](https://revmanic.com) - A curated directory of Sales and GTM tools and platforms where visitors search for tools by the work they need to do. 
 - [Power CM Partners](https://partners.powercm-software.com/auth?mode=up&next=creators): Software creators publish partner campaigns so publishers can promote eligible products through tracked links.
 - [MEDIAPRONET](https://mediapronet.com/submit) - Launch directory where builders list newly shipped startups, tools, and online products; free listing with a homepage badge, or a one-time paid listing that goes live at once.
