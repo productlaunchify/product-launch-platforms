@@ -43,6 +43,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [NewLaunch](https://newlaunch.app/) - Free daily launch platform for makers; a new board starts every day at midnight UTC and the community upvotes launches. Every launch is admin-reviewed, product links are nofollow and no badge is required.
 - [wentlive.today](https://wentlive.today/submit) - Launch platform with Monday, Wednesday and Friday UTC launch cohorts; every submission gets an AI and administrator review and a permanent product page, and the free listing requires a visible badge.
 - [Findstack](https://www.findstack.com/products/add/new) - Software directory where B2B buyers compare SaaS and AI tools by reviews, pricing and features; makers can submit a product for free.
+- [ProductComet](https://www.productcomet.com) - Free product launch and discovery platform for indie hackers, SaaS founders, and AI builders; get a dedicated product page, community upvotes, leaderboard visibility, and a backlink.
 
 ## AI & Tool-Focused Launch Directories
 
