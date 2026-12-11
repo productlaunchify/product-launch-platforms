@@ -13,7 +13,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Launching Next](https://www.launchingnext.com) – List your project for free exposure.
 - [Open Launch](https://open-launch.com/) – Open-source alternative to Product Hunt.
 - [OrbitList](https://orbitlist.io/) – AI-built product directory where you paste a URL and get a listing in about a minute.
-- [PeerPush](https://peerpush.net/) – Get instant visibility for your product and reach early adopters.
+- [PeerPush](https://peerpush.com/) – Product launch and discovery platform with permanent, structured product pages.
 - [DevHunt](https://devhunt.org/) – Developer-focused platform for launching and discovering tech products.
 - [TinyLaunch](https://www.tinylaunch.com/) – A lightweight product launch and discovery platform focused on indie makers and early-stage products.
 - [RankInPublic](https://rankinpublic.xyz/) – Launch your SaaS in weekly tournaments with 1v1 matchups and community votes.
