@@ -46,6 +46,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Findstack](https://www.findstack.com/products/add/new) - Software directory where B2B buyers compare SaaS and AI tools by reviews, pricing and features; makers can submit a product for free.
 - [ProductComet](https://www.productcomet.com) - Free product launch and discovery platform for indie hackers, SaaS founders, and AI builders; get a dedicated product page, community upvotes, leaderboard visibility, and a backlink.
 - [RankCert](https://rankcert.com) - Weekly launch board for indie makers and SaaS founders; up to 20 free launches a week, a permanent product page, and a dofollow link while the maker's site shows the badge.
+- [Shortlist SaaS](https://shortlistsaas.com/for-founders) - SaaS directory where people describe what they need and see listed products ranked by an AI fit score; founders can list up to 5 products per account for free.
 
 ## AI & Tool-Focused Launch Directories
 
