@@ -119,6 +119,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Checked](https://checked.tools) – Directory of AI tools with starting prices read from each tool's own pricing page; free listing for makers.
 - [AI Agency Search](https://aiagencysearch.com) – Directory of AI agencies searchable by service, US city and industry; free listing for agencies.
 - [BotsTest](https://botstest.com/) – Robotics and embodied AI directory with a [free, reviewed submission option](https://botstest.com/submit/) for software, models, hardware, and research resources.
+- [DleCentral](https://dlecentral.com/) – Curated directory of daily dle and browser puzzle games with a [free submission page](https://dlecentral.com/submit) for indie game makers.
 
 ## Launch Tools
 
