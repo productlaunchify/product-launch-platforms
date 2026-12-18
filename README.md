@@ -121,6 +121,12 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [AI Agency Search](https://aiagencysearch.com) – Directory of AI agencies searchable by service, US city and industry; free listing for agencies.
 - [BotsTest](https://botstest.com/) – Robotics and embodied AI directory with a [free, reviewed submission option](https://botstest.com/submit/) for software, models, hardware, and research resources.
 - [DleCentral](https://dlecentral.com/) – Curated directory of daily dle and browser puzzle games with a [free submission page](https://dlecentral.com/submit) for indie game makers.
+- [TheAgentSkillsDir](https://theagentskillsdir.com) – Directory of skills for AI agents (Claude Code skills, SKILL.md packages, skill collections); free listing in exchange for a badge, or a paid featured listing without one.
+- [TheExtensionsDir](https://theextensionsdir.com) – Directory of browser extensions for Chrome, Firefox, Safari and Edge; free listing in exchange for a badge, or a paid featured listing without one.
+- [TheMacAppsDir](https://themacappsdir.com) – Directory of native Mac apps; free listing in exchange for a badge, or a paid featured listing without one.
+- [TheMCPDir](https://themcpdir.com) – Directory of MCP servers, clients and gateways; free listing in exchange for a badge, or a paid featured listing without one.
+- [TheMobileAppsDir](https://themobileappsdir.com) – Directory of iPhone and Android apps; free listing in exchange for a badge, or a paid featured listing without one.
+- [TheOpenSourceDir](https://theopensourcedir.com) – Directory of open-source projects; free listing in exchange for a badge, or a paid featured listing without one.
 
 ## Launch Tools
 
