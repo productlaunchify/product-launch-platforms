@@ -79,6 +79,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Free Trial AI Tools](https://www.freetrialaitools.top/) – AI tool directory with free-plan and trial details and free editorial submission for qualifying tools.
 - [ToolWorthy](https://www.toolworthy.ai/) – AI tools directory with editorial listings, category rankings, and guides. Public browsing is free. Vendor submission is paid only (Fast Listing $49 or Verified Listing $99, one-time); paid placement does not change rankings or scores.
 - [EarlyLore](https://earlylore.com/) – Compare pricing and estimated traffic for SaaS and AI tools. To suggest a product for free, search for `feedback`, open **Feedback & Data Correction**, and choose **Submit Product**.
+- [TOOLPORT](https://toolportmarket.com/en/submit/) – Multilingual AI tools catalog in 13 languages; free listing submission with no account or badge required, optional one-time Fast Track.
 
 
 ## Indie Maker Communities
