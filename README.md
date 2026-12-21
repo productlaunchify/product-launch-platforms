@@ -128,6 +128,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [TheMCPDir](https://themcpdir.com) – Directory of MCP servers, clients and gateways; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheMobileAppsDir](https://themobileappsdir.com) – Directory of iPhone and Android apps; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheOpenSourceDir](https://theopensourcedir.com) – Directory of open-source projects; free listing in exchange for a badge, or a paid featured listing without one.
+- [Play Dle Games](https://playdlegames.com/) – Daily browser puzzle hub (12 original games and 106+ curated daily games) with a [free no-login submission page](https://playdlegames.com/submit) for indie daily game makers.
 
 ## Launch Tools
 
