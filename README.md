@@ -80,6 +80,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [ToolWorthy](https://www.toolworthy.ai/) – AI tools directory with editorial listings, category rankings, and guides. Public browsing is free. Vendor submission is paid only (Fast Listing $49 or Verified Listing $99, one-time); paid placement does not change rankings or scores.
 - [EarlyLore](https://earlylore.com/) – Compare pricing and estimated traffic for SaaS and AI tools. To suggest a product for free, search for `feedback`, open **Feedback & Data Correction**, and choose **Submit Product**.
 - [TOOLPORT](https://toolportmarket.com/en/submit/) – Multilingual AI tools catalog in 13 languages; free listing submission with no account or badge required, optional one-time Fast Track.
+- [AITools](https://allaitools.app/) – Curated AI tools directory across 18 categories with source-verified pricing tiers, side-by-side comparisons, and a [free permanent submission page](https://allaitools.app/submit) for makers.
 
 
 ## Indie Maker Communities
@@ -129,6 +130,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [TheMCPDir](https://themcpdir.com) – Directory of MCP servers, clients and gateways; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheMobileAppsDir](https://themobileappsdir.com) – Directory of iPhone and Android apps; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheOpenSourceDir](https://theopensourcedir.com) – Directory of open-source projects; free listing in exchange for a badge, or a paid featured listing without one.
+- [Play Dle Games](https://playdlegames.com/) – Daily browser puzzle hub (12 original games and 106+ curated daily games) with a [free no-login submission page](https://playdlegames.com/submit) for indie daily game makers.
 
 ## Launch Tools
 
