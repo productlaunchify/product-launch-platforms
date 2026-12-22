@@ -81,6 +81,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [EarlyLore](https://earlylore.com/) – Compare pricing and estimated traffic for SaaS and AI tools. To suggest a product for free, search for `feedback`, open **Feedback & Data Correction**, and choose **Submit Product**.
 - [TOOLPORT](https://toolportmarket.com/en/submit/) – Multilingual AI tools catalog in 13 languages; free listing submission with no account or badge required, optional one-time Fast Track.
 - [AITools](https://allaitools.app/) – Curated AI tools directory across 18 categories with source-verified pricing tiers, side-by-side comparisons, and a [free permanent submission page](https://allaitools.app/submit) for makers.
+- [Tool Index](https://toolindex.net/submit) – Curated directory of AI tools, SaaS and developer software; free listing with a link back and a wait of about four weeks, or a paid one within 24 hours.
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated open-source directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded); free submission via GitHub pull request.
 
 
