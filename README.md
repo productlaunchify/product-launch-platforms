@@ -49,6 +49,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Shortlist SaaS](https://shortlistsaas.com/for-founders) - SaaS directory where people describe what they need and see listed products ranked by an AI fit score; founders can list up to 5 products per account for free.
 - [FinderLaunch](https://finderlaunch.com) - Community launch platform with upvotes and comments; the free launch needs no badge and goes live 65+ days after submitting, every product page links out with a dofollow link, and a $4.99 one-time Premium launch picks the day.
 - [LaunchMention](https://launchmention.com/submit) – Monthly software launches with searchable product pages and private click reports for founders. No reciprocal link required.
+- [Goldmarked](https://goldmarked.com/submit) - Software directory with alternatives and comparison pages; free listing that goes live after the maker upvotes three other products, with a nofollow link that becomes dofollow while the maker's site shows the badge.
 
 ## AI & Tool-Focused Launch Directories
 
