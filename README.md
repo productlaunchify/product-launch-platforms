@@ -85,6 +85,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [AITools](https://allaitools.app/) – Curated AI tools directory across 18 categories with source-verified pricing tiers, side-by-side comparisons, and a [free permanent submission page](https://allaitools.app/submit) for makers.
 - [Tool Index](https://toolindex.net/submit) – Curated directory of AI tools, SaaS and developer software; free listing with a link back and a wait of about four weeks, or a paid one within 24 hours.
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated open-source directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded); free submission via GitHub pull request.
+- [TiorAI](https://tiorai.com/submit/) – English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary; submitting a tool requires an account, and editors review each entry.
 
 
 ## Indie Maker Communities
