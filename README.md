@@ -50,6 +50,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [FinderLaunch](https://finderlaunch.com) - Community launch platform with upvotes and comments; the free launch needs no badge and goes live 65+ days after submitting, every product page links out with a dofollow link, and a $4.99 one-time Premium launch picks the day.
 - [LaunchMention](https://launchmention.com/submit) – Monthly software launches with searchable product pages and private click reports for founders. No reciprocal link required.
 - [Goldmarked](https://goldmarked.com/submit) - Software directory with alternatives and comparison pages; free listing that goes live after the maker upvotes three other products, with a nofollow link that becomes dofollow while the maker's site shows the badge.
+- [SwipeToLaunch](https://swipetolaunch.com/submit) - Launch directory for startups, SaaS and apps where people vote by swiping right or left, with a weekly leaderboard; free listing with a homepage badge, or a one-time paid listing from $9 without one.
 
 ## AI & Tool-Focused Launch Directories
 
