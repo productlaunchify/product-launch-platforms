@@ -51,6 +51,8 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [LaunchMention](https://launchmention.com/submit) – Monthly software launches with searchable product pages and private click reports for founders. No reciprocal link required.
 - [Goldmarked](https://goldmarked.com/submit) - Software directory with alternatives and comparison pages; free listing that goes live after the maker upvotes three other products, with a nofollow link that becomes dofollow while the maker's site shows the badge.
 - [SwipeToLaunch](https://swipetolaunch.com/submit) - Launch directory for startups, SaaS and apps where people vote by swiping right or left, with a weekly leaderboard; free listing with a homepage badge, or a one-time paid listing from $9 without one.
+- [Penguin Startup](https://penguinstartup.com/submit) - Startup launchpad and directory with daily launches; free, human-reviewed listing with a permanent product page in exchange for a badge on your homepage.
+- [Hawk Startup](https://hawkstartup.com/submit) - Startup directory with free, hand-checked listings; each product gets a permanent page and goes live within 24 hours.
 
 ## AI & Tool-Focused Launch Directories
 
@@ -88,6 +90,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated open-source directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded); free submission via GitHub pull request.
 - [TiorAI](https://tiorai.com/submit/) – English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary; submitting a tool requires an account, and editors review each entry.
 - [AI Webcatalog](https://ai-webcatalog.space/ru/submit) – Russian-language AI tools directory with verified pricing, payment methods, platform filters, and alternatives; submitting a tool is free.
+- [AI Services Index](https://aiservicesindex.com/submit) - Directory for comparing AI services (LLM APIs, GPU clouds, vector databases, MLOps tools and AI apps); free, human-reviewed listings.
 
 
 ## Indie Maker Communities
@@ -138,6 +141,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [TheMobileAppsDir](https://themobileappsdir.com) – Directory of iPhone and Android apps; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheOpenSourceDir](https://theopensourcedir.com) – Directory of open-source projects; free listing in exchange for a badge, or a paid featured listing without one.
 - [Play Dle Games](https://playdlegames.com/) – Daily browser puzzle hub (12 original games and 106+ curated daily games) with a [free no-login submission page](https://playdlegames.com/submit) for indie daily game makers.
+- [SecTools.dev](https://sectools.dev/submit) - Directory of security tools, open-source and commercial; free, human-reviewed listings.
 
 ## Launch Tools
 
