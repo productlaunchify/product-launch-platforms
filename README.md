@@ -53,6 +53,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [SwipeToLaunch](https://swipetolaunch.com/submit) - Launch directory for startups, SaaS and apps where people vote by swiping right or left, with a weekly leaderboard; free listing with a homepage badge, or a one-time paid listing from $9 without one.
 - [Penguin Startup](https://penguinstartup.com/submit) - Startup launchpad and directory with daily launches; free, human-reviewed listing with a permanent product page in exchange for a badge on your homepage.
 - [Hawk Startup](https://hawkstartup.com/submit) - Startup directory with free, hand-checked listings; each product gets a permanent page and goes live within 24 hours.
+- [LaunchYay](https://launchyay.com/launch) - Launch platform where founders launch together every Tuesday and people vote and comment for a week; free with a badge on your homepage, or a one-time payment without one.
 
 ## AI & Tool-Focused Launch Directories
 
