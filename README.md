@@ -142,6 +142,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [TheMobileAppsDir](https://themobileappsdir.com) – Directory of iPhone and Android apps; free listing in exchange for a badge, or a paid featured listing without one.
 - [TheOpenSourceDir](https://theopensourcedir.com) – Directory of open-source projects; free listing in exchange for a badge, or a paid featured listing without one.
 - [Play Dle Games](https://playdlegames.com/) – Daily browser puzzle hub (12 original games and 106+ curated daily games) with a [free no-login submission page](https://playdlegames.com/submit) for indie daily game makers.
+- [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) - Directory of affiliate programs compared by commission, cookie window and network; free listing for products that run an affiliate program, no account or badge.
 - [SecTools.dev](https://sectools.dev/submit) - Directory of security tools, open-source and commercial; free, human-reviewed listings.
 
 ## Launch Tools
