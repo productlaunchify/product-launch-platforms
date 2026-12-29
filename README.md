@@ -55,6 +55,8 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Hawk Startup](https://hawkstartup.com/submit) - Startup directory with free, hand-checked listings; each product gets a permanent page and goes live within 24 hours.
 - [LaunchYay](https://launchyay.com/launch) - Launch platform where founders launch together every Tuesday and people vote and comment for a week; free with a badge on your homepage, or a one-time payment without one.
 - [Skip The Rest](https://skiptherest.com/for-makers) - Directory that compares online software for small teams on what it does and what it costs, with prices checked on the makers' own pages; a tool's page is free, and so is claiming it with a badge on your site.
+- [itjustclicked](https://itjustclicked.com/get-listed) - Shortlists of software, AI tools and agencies grouped by the buyer they fit; free to submit without an account, and labelled featured places are a paid option.
+- [Lister](https://www.lister.ai/companies) - Top 10 rankings of AI tools, SaaS and agencies; free to submit for review, with paid options.
 
 ## AI & Tool-Focused Launch Directories
 
@@ -93,6 +95,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [TiorAI](https://tiorai.com/submit/) – English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary; submitting a tool requires an account, and editors review each entry.
 - [AI Webcatalog](https://ai-webcatalog.space/ru/submit) – Russian-language AI tools directory with verified pricing, payment methods, platform filters, and alternatives; submitting a tool is free.
 - [AI Services Index](https://aiservicesindex.com/submit) - Directory for comparing AI services (LLM APIs, GPU clouds, vector databases, MLOps tools and AI apps); free, human-reviewed listings.
+- [Agent Index](https://aiagentindex.com/get-listed/) - Directory of AI agents, agent tools, MCP servers and AI agencies; free to submit without an account, a person reads every request, and a Featured place is a paid option.
 
 
 ## Indie Maker Communities
