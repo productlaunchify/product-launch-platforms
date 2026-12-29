@@ -145,6 +145,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Play Dle Games](https://playdlegames.com/) – Daily browser puzzle hub (12 original games and 106+ curated daily games) with a [free no-login submission page](https://playdlegames.com/submit) for indie daily game makers.
 - [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) - Directory of affiliate programs compared by commission, cookie window and network; free listing for products that run an affiliate program, no account or badge.
 - [SecTools.dev](https://sectools.dev/submit) - Directory of security tools, open-source and commercial; free, human-reviewed listings.
+- [Banana.dog](https://banana.dog/) – Small directory of weird and wonderful web tools on any topic; [free listing by merge request](https://banana.dog/submit.html) on GitLab, for tools that have a free version.
 
 ## Launch Tools
 
