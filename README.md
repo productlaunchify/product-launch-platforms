@@ -54,6 +54,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Penguin Startup](https://penguinstartup.com/submit) - Startup launchpad and directory with daily launches; free, human-reviewed listing with a permanent product page in exchange for a badge on your homepage.
 - [Hawk Startup](https://hawkstartup.com/submit) - Startup directory with free, hand-checked listings; each product gets a permanent page and goes live within 24 hours.
 - [LaunchYay](https://launchyay.com/launch) - Launch platform where founders launch together every Tuesday and people vote and comment for a week; free with a badge on your homepage, or a one-time payment without one.
+- [Skip The Rest](https://skiptherest.com/for-makers) - Directory that compares online software for small teams on what it does and what it costs, with prices checked on the makers' own pages; a tool's page is free, and so is claiming it with a badge on your site.
 
 ## AI & Tool-Focused Launch Directories
 
