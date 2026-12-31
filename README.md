@@ -150,6 +150,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) - Directory of affiliate programs compared by commission, cookie window and network; free listing for products that run an affiliate program, no account or badge.
 - [SecTools.dev](https://sectools.dev/submit) - Directory of security tools, open-source and commercial; free, human-reviewed listings.
 - [Banana.dog](https://banana.dog/) – Small directory of weird and wonderful web tools on any topic; [free listing by merge request](https://banana.dog/submit.html) on GitLab, for tools that have a free version.
+- - [Hecton](https://hecton.pro) -  Monthly product index.
 
 ## Launch Tools
 
