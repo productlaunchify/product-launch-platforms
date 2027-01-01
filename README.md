@@ -152,6 +152,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [SecTools.dev](https://sectools.dev/submit) - Directory of security tools, open-source and commercial; free, human-reviewed listings.
 - [Banana.dog](https://banana.dog/) – Small directory of weird and wonderful web tools on any topic; [free listing by merge request](https://banana.dog/submit.html) on GitLab, for tools that have a free version.
 - [Hecton](https://hecton.pro) -  Monthly product index.
+- [BrowseApps](https://browseapps.sh) - Open MIT directory where iOS and Android app creators list mobile apps via [/submit/](https://browseapps.sh/submit/) so AI agents can navigate them using verified SKILL.md guides and App Maps; free listing with no reciprocal badge or paid tier.
 
 ## Launch Tools
 
