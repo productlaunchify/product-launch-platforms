@@ -58,6 +58,7 @@ A curated list of **product launch platforms, communities, and directories** whe
 - [Skip The Rest](https://skiptherest.com/for-makers) - Directory that compares online software for small teams on what it does and what it costs, with prices checked on the makers' own pages; a tool's page is free, and so is claiming it with a badge on your site.
 - [itjustclicked](https://itjustclicked.com/get-listed) - Shortlists of software, AI tools and agencies grouped by the buyer they fit; no account needed, places are paid.
 - [Lister](https://www.lister.ai/companies) - Top 10 rankings of AI tools, SaaS and agencies; no account needed, places are paid.
+- [LaunchMori](https://launchmori.com) – Daily product launch directory with community votes, free listing, and optional Publish now ($14), Spotlight ($49/7 days), and Featured ($129/30 days) placements.
 
 ## AI & Tool-Focused Launch Directories
 
